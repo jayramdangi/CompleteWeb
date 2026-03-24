@@ -1,0 +1,27 @@
+
+.container {
+     background-color: aquamarine;
+     height: 1000px;
+     display: flex;
+     gap: 5px;
+}
+
+.box{
+     height: 100px;
+     width: 150px;
+     border: 5px solid black;
+}
+
+.box1{
+     background-color: red;
+}
+
+.box2{
+     background-color: green;
+}
+.box3{
+     background-color: blanchedalmond;
+}
+.box4{
+     background-color: yellow;
+}

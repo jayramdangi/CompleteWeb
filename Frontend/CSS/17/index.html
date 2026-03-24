@@ -1,0 +1,94 @@
+
+
+let's learn about 
+animation 
+
+<div class="container">
+    <div class="Box">
+
+    </div>
+</div>
+
+
+#div{
+     
+    animation-name: movement, 
+    animation-duration:3s; 
+    animation-timing-function: ease-in; 
+    animation-delay:2s;
+    animation-iteration-count:3;// infinite
+    position: relative;
+    animation-direction:alternate;
+    animation-direction: reverse; 
+    // alternate-reverse;
+    // to control speed use animation 
+    // animation-duration
+    // animation-fill-mode; 
+}
+
+@keyframes movement {
+ 
+     from{
+        top:0px;
+        left:0px;
+     }
+     to{
+         top:0px;
+        left:800px;
+        }
+
+}
+
+// we can take other tihings than top left
+// like 
+]// tranform : tanslate(0px) 
+
+and in to transform: tanslate(13px); 
+
+so no relative needed ; 
+
+
+
+// one more way for the keyframe 
+// fo r multiple movements 
+
+// suppose we want a ball from 
+bottom center to left center to top center 
+to right center 
+// we cant do with from to 
+
+// so we have one @keyframes movement{
+    0%{
+   transform: translate(0vw, 0vh); 
+    }
+    25%{
+        transform: translate(30vw, -30vh); 
+    }
+    50%{
+           
+        tranform: translate(60vw, ovh )
+    }
+    75%{
+
+    }
+    100%{
+
+    }
+}
+
+and so on ...
+
+short hand property 
+
+
+rotating a circle 
+
+from{
+    transform: rotate(0deg) translate(300px)
+; }
+to{
+     trnasform: rotate(360deg) translate(300px);
+}
+
+
+

@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#img {
+     height: 30vh;
+     width: 30vw;
+     border-radius: 10%;
+     margin: 5px;
+}
+
+#card {
+      height: max-content;
+      width: 32vw;
+      border: 3px solid #000000;
+      display: inline-block;
+      position: relative;
+}
+
+div {
+     display: inline-block;
+}
+
+#head{
+     margin: 5px;
+}
+
+#rating {
+    background-color: rgb(85, 230, 85);
+    border-radius: 10%;
+    padding: 1px 4px;
+     position: absolute; 
+     right: 5px;
+}

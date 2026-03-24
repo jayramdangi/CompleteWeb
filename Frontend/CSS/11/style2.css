@@ -1,0 +1,25 @@
+
+.container{
+     height: 200px; 
+     width: 200px;
+     background-color: blue;
+}
+
+
+
+
+@media (max-width:400px)
+{
+     /* jab max-width 400 ho matlab 0 to 400 */
+     .container{
+        background-color: black;
+        /*  bina media query wala toh always applicable it can over write this */
+     }
+}
+
+
+@media(max-width:400px) and (min-width:300px)
+{
+      
+}
+

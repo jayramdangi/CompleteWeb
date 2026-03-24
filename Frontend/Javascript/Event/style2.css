@@ -1,0 +1,13 @@
+
+#grandParent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:aquamarine;
+}
+
+#parent{
+    display:flex; 
+    justify-content: center;
+    align-items: center;
+}

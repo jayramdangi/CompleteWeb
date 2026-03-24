@@ -1,0 +1,83 @@
+
+
+// transform 
+
+
+the transform css property lets you rotate 
+scale , skew or translate and element 
+
+
+when we take mouse we want it to 
+move 
+
+.Box:hover{
+     transform: translate(200px); 
+     // moves 200px in right 
+     // can be controled by transition
+     // if you provide two value 
+     // it moves in x and y axis 
+     transofrm: translate(200px, -200px)
+     // moves above and right 
+     // can change
+
+     transform: scale(2) ; 
+     will scale the size twice 
+     // can take two aarg 
+     transform: scale(2,3); 
+     // twice in x and thrice in y 
+
+     transform: rotate(45deg); 
+     // you can give -ve; 
+     // +ve is clockwise -ve anti
+
+
+     transform: skew(40deg); 
+     // sskew means tlting in x direction 
+     // -40 deg is tilting in y direction
+
+     // for having more than 1 translation 
+     we have to use chainging 
+
+     transform: translate(200px, 300px) scale(2) rotate(45deg); 
+     // now this above transform thing
+     // will give use all that 
+     // always remembeer no , in css
+
+     // now one more way to rotate 
+     // till now we rotate by center of the box 
+     // but if we want to rotea 
+     aroudn topleft, top bottom , right topleft and 
+     all 
+     we say 
+     transofrom-origin: bottom right;
+
+
+
+}
+
+
+
+<!--  3d transformation -->
+
+<!-- so now we will work on 3d transformation -->
+
+
+// what actually is a 3d transformation
+
+// 3d transformation is way to manipulate 
+
+transform: rotatex(40deg); 
+
+// so around x axis it rotats 
+// and normal rotate rotates on clockwise 
+// and anticlockwise 
+
+// we can use translatex, 
+// translatey 
+// tanslatez also 
+// in z it is moving but cna't see 
+// so we can add perspective(300px) with 
+// z so it shows the perspectie distance 
+
+// now scalex , scaley , scalez is also there
+

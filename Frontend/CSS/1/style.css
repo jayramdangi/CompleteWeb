@@ -1,0 +1,33 @@
+
+ul {
+    color:red; 
+
+}
+
+h1 {
+     color: gray;
+     background-color: yellow;
+}
+
+
+li {
+     background-color: aqua;
+     
+}
+
+body {
+     background-color: green;
+}
+
+/* // if we want to select all the tags everything inside the body we use the universal selector * 
+*/
+
+
+* {
+    font-size: 40px;
+}
+
+
+
+
+ 

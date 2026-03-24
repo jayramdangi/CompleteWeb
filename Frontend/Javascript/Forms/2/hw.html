@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Health Detials Form</h1>
+
+    <form action="">
+
+         <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="nam">Full Name:</label>
+            <input type="text" id="nam" name:"fullName">
+
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" name="date" id="dob">
+
+            <br><br>
+
+            <label for="phone">Phone Number :</label>
+            <input type="tel" id="phone" name="phoneNumber">
+
+            <br><br>
+
+
+
+         </fieldset>
+
+         <fieldset>
+            <legend>Medical History</legend>
+
+             <label for="bg">Blood Group</label>
+             <select name="bloodGrp" id="bg">
+                <option value="" selected disabled>Select your blood Group</option>
+                <option value="A+">A+</option>
+                <option value="O">O+</option>
+             </select>
+
+              <br><br>
+             <label for="qn1">Do you wear glasses or contact lenses</label>
+             <br>
+             <input type="radio" name="qn1" id="yes" value="yes">
+            
+             <label for="yes">Yes</label>
+             
+             <br>
+             <input type="radio" name="qn1" id="no" value="no">
+             <label for="no">No</label>
+
+            <br><br>
+            <label for="pc">Pre-existing Condition:</label>
+            <br>
+            <textarea name="preCondition" id="pc"></textarea>
+
+            <br><br>
+
+            <label for="allergy">Allergies:</label>
+
+            <input type="radio" name="allergy" value="peanuts" id="pt">
+            <label for="pt">Peanuts</label>
+
+            <input type="radio" name="allergy" value="none" id="no">
+            <label for="no">None</label>
+
+         </fieldset>
+
+         <fieldset>
+            <legend>Doctor choice</legend>
+
+             <label for="dc">Select your Doctor</label>
+             
+             <select name="doc" id="dc">
+                <option value="" selected disabled>Doctors</option>
+                <option value="aalok">Aalok Mandliya</option>
+                <option value="aanand Sharma">Aanand Sharma</option>
+
+             </select>
+
+         </fieldset>
+
+
+
+    </form>
+    
+</body>
+</html>
